@@ -96,7 +96,7 @@ namespace SoundCore.UI
             pnlHeader.Dock = DockStyle.Top;
             pnlHeader.Location = new Point(14, 14);
             pnlHeader.Name = "pnlHeader";
-            pnlHeader.Size = new Size(1112, 52);
+            pnlHeader.Size = new Size(1132, 52);
             pnlHeader.TabIndex = 0;
 
             lblBadgeTec.BackColor = Color.FromArgb(14, 165, 233);
@@ -130,7 +130,7 @@ namespace SoundCore.UI
             lblModoActivo.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             lblModoActivo.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblModoActivo.ForeColor = Color.FromArgb(16, 185, 129);
-            lblModoActivo.Location = new Point(848, 14);
+            lblModoActivo.Location = new Point(868, 14);
             lblModoActivo.Name = "lblModoActivo";
             lblModoActivo.Size = new Size(250, 24);
             lblModoActivo.TabIndex = 3;
@@ -141,7 +141,7 @@ namespace SoundCore.UI
             pnlSpacerTop1.Dock = DockStyle.Top;
             pnlSpacerTop1.Location = new Point(14, 66);
             pnlSpacerTop1.Name = "pnlSpacerTop1";
-            pnlSpacerTop1.Size = new Size(1112, 10);
+            pnlSpacerTop1.Size = new Size(1132, 10);
             pnlSpacerTop1.TabIndex = 1;
 
             pnlRegistro.BackColor = Color.FromArgb(19, 29, 49);
@@ -161,7 +161,7 @@ namespace SoundCore.UI
             pnlRegistro.Dock = DockStyle.Top;
             pnlRegistro.Location = new Point(14, 76);
             pnlRegistro.Name = "pnlRegistro";
-            pnlRegistro.Size = new Size(1112, 114);
+            pnlRegistro.Size = new Size(1132, 114);
             pnlRegistro.TabIndex = 2;
 
             lblSecRegistro.AutoSize = true;
@@ -304,17 +304,17 @@ namespace SoundCore.UI
             pnlSpacerTop2.Dock = DockStyle.Top;
             pnlSpacerTop2.Location = new Point(14, 190);
             pnlSpacerTop2.Name = "pnlSpacerTop2";
-            pnlSpacerTop2.Size = new Size(1112, 10);
+            pnlSpacerTop2.Size = new Size(1132, 10);
             pnlSpacerTop2.TabIndex = 3;
 
             pnlBenchmark.BackColor = Color.FromArgb(19, 29, 49);
             pnlBenchmark.Controls.Add(txtResultadosBenchmark);
             pnlBenchmark.Controls.Add(pnlBenchmarkTop);
             pnlBenchmark.Dock = DockStyle.Bottom;
-            pnlBenchmark.Location = new Point(14, 578);
+            pnlBenchmark.Location = new Point(14, 590);
             pnlBenchmark.Name = "pnlBenchmark";
             pnlBenchmark.Padding = new Padding(14, 8, 14, 12);
-            pnlBenchmark.Size = new Size(1112, 178);
+            pnlBenchmark.Size = new Size(1132, 196);
             pnlBenchmark.TabIndex = 5;
 
             pnlBenchmarkTop.BackColor = Color.FromArgb(19, 29, 49);
@@ -325,7 +325,7 @@ namespace SoundCore.UI
             pnlBenchmarkTop.Dock = DockStyle.Top;
             pnlBenchmarkTop.Location = new Point(14, 8);
             pnlBenchmarkTop.Name = "pnlBenchmarkTop";
-            pnlBenchmarkTop.Size = new Size(1084, 44);
+            pnlBenchmarkTop.Size = new Size(1104, 44);
             pnlBenchmarkTop.TabIndex = 0;
 
             lblSecBenchmark.AutoSize = true;
@@ -385,15 +385,15 @@ namespace SoundCore.UI
             txtResultadosBenchmark.Name = "txtResultadosBenchmark";
             txtResultadosBenchmark.ReadOnly = true;
             txtResultadosBenchmark.ScrollBars = ScrollBars.Vertical;
-            txtResultadosBenchmark.Size = new Size(1084, 114);
+            txtResultadosBenchmark.Size = new Size(1104, 132);
             txtResultadosBenchmark.TabIndex = 1;
             txtResultadosBenchmark.Text = "Presione 'Iniciar Prueba de Rendimiento' para contrastar ListaSimpleEnlazada<T>, LinkedList<T> y List<T> con Stopwatch.";
 
             pnlSpacerBottom.BackColor = Color.FromArgb(11, 15, 25);
             pnlSpacerBottom.Dock = DockStyle.Bottom;
-            pnlSpacerBottom.Location = new Point(14, 568);
+            pnlSpacerBottom.Location = new Point(14, 580);
             pnlSpacerBottom.Name = "pnlSpacerBottom";
-            pnlSpacerBottom.Size = new Size(1112, 10);
+            pnlSpacerBottom.Size = new Size(1132, 10);
             pnlSpacerBottom.TabIndex = 4;
 
             pnlCentro.BackColor = Color.FromArgb(11, 15, 25);
@@ -403,9 +403,10 @@ namespace SoundCore.UI
             pnlCentro.Dock = DockStyle.Fill;
             pnlCentro.Location = new Point(14, 200);
             pnlCentro.Name = "pnlCentro";
-            pnlCentro.Size = new Size(1112, 368);
+            pnlCentro.Size = new Size(1132, 380);
             pnlCentro.TabIndex = 3;
 
+            pnlAcciones.AutoScroll = true;
             pnlAcciones.BackColor = Color.FromArgb(19, 29, 49);
             pnlAcciones.Controls.Add(btnLimpiar);
             pnlAcciones.Controls.Add(btnPurgar);
@@ -418,13 +419,13 @@ namespace SoundCore.UI
             pnlAcciones.Dock = DockStyle.Left;
             pnlAcciones.Location = new Point(0, 0);
             pnlAcciones.Name = "pnlAcciones";
-            pnlAcciones.Size = new Size(266, 368);
+            pnlAcciones.Size = new Size(266, 380);
             pnlAcciones.TabIndex = 0;
 
             lblSecAcciones.AutoSize = true;
             lblSecAcciones.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSecAcciones.ForeColor = Color.FromArgb(56, 189, 248);
-            lblSecAcciones.Location = new Point(14, 12);
+            lblSecAcciones.Location = new Point(14, 10);
             lblSecAcciones.Name = "lblSecAcciones";
             lblSecAcciones.Size = new Size(124, 15);
             lblSecAcciones.TabIndex = 0;
@@ -437,9 +438,9 @@ namespace SoundCore.UI
             btnEncolarFinal.FlatStyle = FlatStyle.Flat;
             btnEncolarFinal.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnEncolarFinal.ForeColor = Color.White;
-            btnEncolarFinal.Location = new Point(14, 36);
+            btnEncolarFinal.Location = new Point(14, 34);
             btnEncolarFinal.Name = "btnEncolarFinal";
-            btnEncolarFinal.Size = new Size(238, 38);
+            btnEncolarFinal.Size = new Size(238, 34);
             btnEncolarFinal.TabIndex = 1;
             btnEncolarFinal.Text = "+ Encolar al Final";
             btnEncolarFinal.UseVisualStyleBackColor = false;
@@ -452,9 +453,9 @@ namespace SoundCore.UI
             btnReproducirSiguiente.FlatStyle = FlatStyle.Flat;
             btnReproducirSiguiente.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnReproducirSiguiente.ForeColor = Color.White;
-            btnReproducirSiguiente.Location = new Point(14, 82);
+            btnReproducirSiguiente.Location = new Point(14, 74);
             btnReproducirSiguiente.Name = "btnReproducirSiguiente";
-            btnReproducirSiguiente.Size = new Size(238, 38);
+            btnReproducirSiguiente.Size = new Size(238, 34);
             btnReproducirSiguiente.TabIndex = 2;
             btnReproducirSiguiente.Text = "⏭ Reproducir Siguiente";
             btnReproducirSiguiente.UseVisualStyleBackColor = false;
@@ -467,9 +468,9 @@ namespace SoundCore.UI
             btnAvanzar.FlatStyle = FlatStyle.Flat;
             btnAvanzar.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnAvanzar.ForeColor = Color.White;
-            btnAvanzar.Location = new Point(14, 128);
+            btnAvanzar.Location = new Point(14, 114);
             btnAvanzar.Name = "btnAvanzar";
-            btnAvanzar.Size = new Size(238, 38);
+            btnAvanzar.Size = new Size(238, 34);
             btnAvanzar.TabIndex = 3;
             btnAvanzar.Text = "⏩ Avanzar Pista";
             btnAvanzar.UseVisualStyleBackColor = false;
@@ -483,9 +484,9 @@ namespace SoundCore.UI
             btnInvertir.FlatStyle = FlatStyle.Flat;
             btnInvertir.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnInvertir.ForeColor = Color.FromArgb(241, 245, 249);
-            btnInvertir.Location = new Point(14, 174);
+            btnInvertir.Location = new Point(14, 154);
             btnInvertir.Name = "btnInvertir";
-            btnInvertir.Size = new Size(238, 38);
+            btnInvertir.Size = new Size(238, 34);
             btnInvertir.TabIndex = 4;
             btnInvertir.Text = "⇅ Invertir Lista (In-Place)";
             btnInvertir.UseVisualStyleBackColor = false;
@@ -499,9 +500,9 @@ namespace SoundCore.UI
             btnOrdenarBpm.FlatStyle = FlatStyle.Flat;
             btnOrdenarBpm.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnOrdenarBpm.ForeColor = Color.FromArgb(241, 245, 249);
-            btnOrdenarBpm.Location = new Point(14, 220);
+            btnOrdenarBpm.Location = new Point(14, 194);
             btnOrdenarBpm.Name = "btnOrdenarBpm";
-            btnOrdenarBpm.Size = new Size(238, 38);
+            btnOrdenarBpm.Size = new Size(238, 34);
             btnOrdenarBpm.TabIndex = 5;
             btnOrdenarBpm.Text = "⚡ Ordenar por Curva BPM";
             btnOrdenarBpm.UseVisualStyleBackColor = false;
@@ -515,9 +516,9 @@ namespace SoundCore.UI
             btnPurgar.FlatStyle = FlatStyle.Flat;
             btnPurgar.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnPurgar.ForeColor = Color.FromArgb(241, 245, 249);
-            btnPurgar.Location = new Point(14, 266);
+            btnPurgar.Location = new Point(14, 234);
             btnPurgar.Name = "btnPurgar";
-            btnPurgar.Size = new Size(238, 38);
+            btnPurgar.Size = new Size(238, 34);
             btnPurgar.TabIndex = 6;
             btnPurgar.Text = "✕ Purgar Duplicados";
             btnPurgar.UseVisualStyleBackColor = false;
@@ -531,9 +532,9 @@ namespace SoundCore.UI
             btnLimpiar.FlatStyle = FlatStyle.Flat;
             btnLimpiar.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnLimpiar.ForeColor = Color.FromArgb(148, 163, 184);
-            btnLimpiar.Location = new Point(14, 314);
+            btnLimpiar.Location = new Point(14, 276);
             btnLimpiar.Name = "btnLimpiar";
-            btnLimpiar.Size = new Size(238, 34);
+            btnLimpiar.Size = new Size(238, 32);
             btnLimpiar.TabIndex = 7;
             btnLimpiar.Text = "Limpiar Cola Activa";
             btnLimpiar.UseVisualStyleBackColor = false;
@@ -543,7 +544,7 @@ namespace SoundCore.UI
             pnlSpacerCenter.Dock = DockStyle.Left;
             pnlSpacerCenter.Location = new Point(266, 0);
             pnlSpacerCenter.Name = "pnlSpacerCenter";
-            pnlSpacerCenter.Size = new Size(10, 368);
+            pnlSpacerCenter.Size = new Size(10, 380);
             pnlSpacerCenter.TabIndex = 1;
 
             pnlPlaylist.BackColor = Color.FromArgb(19, 29, 49);
@@ -554,7 +555,7 @@ namespace SoundCore.UI
             pnlPlaylist.Location = new Point(276, 0);
             pnlPlaylist.Name = "pnlPlaylist";
             pnlPlaylist.Padding = new Padding(14, 10, 14, 8);
-            pnlPlaylist.Size = new Size(836, 368);
+            pnlPlaylist.Size = new Size(856, 380);
             pnlPlaylist.TabIndex = 2;
 
             pnlNowPlayingBar.BackColor = Color.FromArgb(19, 29, 49);
@@ -563,7 +564,7 @@ namespace SoundCore.UI
             pnlNowPlayingBar.Dock = DockStyle.Top;
             pnlNowPlayingBar.Location = new Point(14, 10);
             pnlNowPlayingBar.Name = "pnlNowPlayingBar";
-            pnlNowPlayingBar.Size = new Size(808, 62);
+            pnlNowPlayingBar.Size = new Size(828, 62);
             pnlNowPlayingBar.TabIndex = 0;
 
             lblSecPlaylist.AutoSize = true;
@@ -582,7 +583,7 @@ namespace SoundCore.UI
             lblNowPlaying.Location = new Point(0, 22);
             lblNowPlaying.Name = "lblNowPlaying";
             lblNowPlaying.Padding = new Padding(10, 0, 10, 0);
-            lblNowPlaying.Size = new Size(808, 32);
+            lblNowPlaying.Size = new Size(828, 32);
             lblNowPlaying.TabIndex = 1;
             lblNowPlaying.Text = "▶ En espera — Presione 'Avanzar Pista' para reproducir la cabeza de la cola";
             lblNowPlaying.TextAlign = ContentAlignment.MiddleLeft;
@@ -590,9 +591,9 @@ namespace SoundCore.UI
             pnlFooterStats.BackColor = Color.FromArgb(19, 29, 49);
             pnlFooterStats.Controls.Add(lblEstadisticas);
             pnlFooterStats.Dock = DockStyle.Bottom;
-            pnlFooterStats.Location = new Point(14, 328);
+            pnlFooterStats.Location = new Point(14, 340);
             pnlFooterStats.Name = "pnlFooterStats";
-            pnlFooterStats.Size = new Size(808, 32);
+            pnlFooterStats.Size = new Size(828, 32);
             pnlFooterStats.TabIndex = 2;
 
             lblEstadisticas.Dock = DockStyle.Fill;
@@ -600,7 +601,7 @@ namespace SoundCore.UI
             lblEstadisticas.ForeColor = Color.FromArgb(56, 189, 248);
             lblEstadisticas.Location = new Point(0, 0);
             lblEstadisticas.Name = "lblEstadisticas";
-            lblEstadisticas.Size = new Size(808, 32);
+            lblEstadisticas.Size = new Size(828, 32);
             lblEstadisticas.TabIndex = 0;
             lblEstadisticas.Text = "Total en cola: 0 pistas  |  Duración acumulada: 0m 00s";
             lblEstadisticas.TextAlign = ContentAlignment.MiddleLeft;
@@ -647,7 +648,7 @@ namespace SoundCore.UI
             dgvCola.RowHeadersVisible = false;
             dgvCola.RowTemplate.Height = 30;
             dgvCola.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvCola.Size = new Size(808, 256);
+            dgvCola.Size = new Size(828, 268);
             dgvCola.TabIndex = 1;
 
             colPos.FillWeight = 8F;
@@ -695,7 +696,7 @@ namespace SoundCore.UI
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(11, 15, 25);
-            ClientSize = new Size(1140, 770);
+            ClientSize = new Size(1160, 800);
             Controls.Add(pnlCentro);
             Controls.Add(pnlSpacerBottom);
             Controls.Add(pnlBenchmark);
@@ -704,7 +705,7 @@ namespace SoundCore.UI
             Controls.Add(pnlSpacerTop1);
             Controls.Add(pnlHeader);
             ForeColor = Color.FromArgb(241, 245, 249);
-            MinimumSize = new Size(1080, 740);
+            MinimumSize = new Size(1120, 770);
             Name = "MainForm";
             Padding = new Padding(14);
             StartPosition = FormStartPosition.CenterScreen;
