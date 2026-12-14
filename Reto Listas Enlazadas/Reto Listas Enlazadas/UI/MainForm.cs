@@ -1,6 +1,7 @@
 using System.Runtime.CompilerServices;
 using SoundCore.EstructurasPropias;
 using SoundCore.Modelos;
+using SoundCore.Servicios;
 
 namespace SoundCore.UI
 {
@@ -251,8 +252,43 @@ namespace SoundCore.UI
             RefrescarVista();
         }
 
-        private void btnBenchmark_Click(object? sender, EventArgs e)
+        private async void btnBenchmark_Click(object? sender, EventArgs e)
         {
+            int cantidad = (int)numBenchmarkCantidad.Value;
+            btnBenchmark.Enabled = false;
+            numBenchmarkCantidad.Enabled = false;
+            btnBenchmark.Text = "Ejecutando benchmark...";
+            txtResultadosBenchmark.Text = $"Ejecutando prueba de estrés con {cantidad:N0} inserciones intermedias (\"Up Next\")...";
+
+            try
+            {
+                var resultado = await Task.Run(() => MotorBenchmark.EjecutarPruebaInsercionIntermedia(cantidad));
+                if (IsDisposed || Disposing)
+                    return;
+
+                txtResultadosBenchmark.Text = resultado.GenerarReporte();
+            }
+            catch (Exception ex)
+            {
+                if (IsDisposed || Disposing)
+                    return;
+
+                txtResultadosBenchmark.Text = $"Error al ejecutar el benchmark: {ex.Message}";
+                MessageBox.Show(
+                    $"Ocurrió un error al ejecutar la prueba de rendimiento: {ex.Message}",
+                    "Error en Benchmark",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
+            finally
+            {
+                if (!IsDisposed && !Disposing)
+                {
+                    btnBenchmark.Enabled = true;
+                    numBenchmarkCantidad.Enabled = true;
+                    btnBenchmark.Text = "⚡ Iniciar Prueba de Rendimiento";
+                }
+            }
         }
 
         private void RefrescarVista()
@@ -273,7 +309,10 @@ namespace SoundCore.UI
                     totalPistas++;
                     var p = nodo.Valor;
                     duracionTotal += p.DuracionSegundos;
-                    string enlace = $"Nodo 0x{RuntimeHelpers.GetHashCode(nodo) & 0xFFFF:X4} → {(nodo.Siguiente != null ? "Next" : "Null")}";
+                    string siguiente = nodo.Siguiente != null
+                        ? $"0x{RuntimeHelpers.GetHashCode(nodo.Siguiente) & 0xFFFF:X4}"
+                        : "Null";
+                    string enlace = $"0x{RuntimeHelpers.GetHashCode(nodo) & 0xFFFF:X4} → {siguiente}";
                     dgvCola.Rows.Add(
                         totalPistas.ToString("D3"),
                         p.Id.ToString("D3"),
@@ -295,7 +334,10 @@ namespace SoundCore.UI
                     totalPistas++;
                     var p = nodo.Value;
                     duracionTotal += p.DuracionSegundos;
-                    string enlace = $"0x{RuntimeHelpers.GetHashCode(nodo) & 0xFFFF:X4} ↔ {(nodo.Next != null ? "Next" : "Null")}";
+                    string siguiente = nodo.Next != null
+                        ? $"0x{RuntimeHelpers.GetHashCode(nodo.Next) & 0xFFFF:X4}"
+                        : "Null";
+                    string enlace = $"0x{RuntimeHelpers.GetHashCode(nodo) & 0xFFFF:X4} ↔ {siguiente}";
                     dgvCola.Rows.Add(
                         totalPistas.ToString("D3"),
                         p.Id.ToString("D3"),
