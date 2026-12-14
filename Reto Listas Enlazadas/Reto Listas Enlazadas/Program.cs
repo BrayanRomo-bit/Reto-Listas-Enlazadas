@@ -1,3 +1,5 @@
+using SoundCore.UI;
+
 namespace Reto_Listas_Enlazadas
 {
     internal static class Program
@@ -6,7 +8,7 @@ namespace Reto_Listas_Enlazadas
         static void Main()
         {
             ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+            Application.Run(new MainForm());
         }
     }
 }
