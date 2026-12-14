@@ -140,7 +140,7 @@ namespace SoundCore.UI
                 }
 
                 lblNowPlaying.Text = $"▶ Sonando: {_pistaSonando.Titulo} - {_pistaSonando.Artista} ({_pistaSonando.Bpm} BPM)";
-                lblNowPlaying.ForeColor = Color.FromArgb(16, 185, 129);
+                lblNowPlaying.ForeColor = Color.FromArgb(111, 179, 156);
                 RefrescarVista();
             }
             catch (InvalidOperationException)
@@ -286,7 +286,7 @@ namespace SoundCore.UI
                 {
                     btnBenchmark.Enabled = true;
                     numBenchmarkCantidad.Enabled = true;
-                    btnBenchmark.Text = "⚡ Iniciar Prueba de Rendimiento";
+                    btnBenchmark.Text = "Iniciar Prueba de Rendimiento";
                 }
             }
         }
@@ -300,8 +300,8 @@ namespace SoundCore.UI
 
             if (rbPropia.Checked)
             {
-                lblModoActivo.Text = "● Activo: Lista Simple Propia";
-                lblModoActivo.ForeColor = Color.FromArgb(56, 189, 248);
+                lblModoActivo.Text = "Estructura activa: Lista Simple Propia";
+                lblModoActivo.ForeColor = Color.FromArgb(122, 162, 196);
 
                 var nodo = _colaPropia.Cabeza;
                 while (nodo != null)
@@ -325,8 +325,8 @@ namespace SoundCore.UI
             }
             else if (rbLinkedList.Checked)
             {
-                lblModoActivo.Text = "● Activo: .NET LinkedList<T>";
-                lblModoActivo.ForeColor = Color.FromArgb(167, 139, 250);
+                lblModoActivo.Text = "Estructura activa: .NET LinkedList<T>";
+                lblModoActivo.ForeColor = Color.FromArgb(163, 168, 184);
 
                 var nodo = _colaLinkedList.First;
                 while (nodo != null)
@@ -350,8 +350,8 @@ namespace SoundCore.UI
             }
             else
             {
-                lblModoActivo.Text = "● Activo: .NET List<T>";
-                lblModoActivo.ForeColor = Color.FromArgb(251, 113, 133);
+                lblModoActivo.Text = "Estructura activa: .NET List<T>";
+                lblModoActivo.ForeColor = Color.FromArgb(139, 148, 158);
 
                 for (int i = 0; i < _colaList.Count; i++)
                 {
